@@ -1,0 +1,7 @@
+{
+  "port": "8080",
+  "db_type": "csv",
+  "db_path": "data/ips.csv",
+  "rate_limit_requests": 4,
+  "rate_limit_window_seconds": 60
+}
